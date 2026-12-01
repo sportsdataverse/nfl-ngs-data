@@ -453,3 +453,5 @@ season,season_type,week,game_id,game_key,game_date,home_team_id,home_team_abbr,v
 2026,REG,12,2026112908,60354,11/29/2026,4500,SF,4600,SEA,visitor,1,DAR466141,4600,SEA,Sam Darnold,S.Darnold,https://static.www.nfl.com/image/upload/{formatInstructions}/league/fyay8vruj0cqmhopufzk,QB,14,211,27,19,2,2,
 2026,REG,12,2026112909,60355,11/29/2026,4400,LAC,3200,NE,home,1,UIA415291,4400,LAC,DJ Uiagalelei,D.Uiagalelei,https://static.www.nfl.com/image/upload/{formatInstructions}/league/uxkbvrw5eu41udzsesnu,QB,7,180,34,15,1,0,
 2026,REG,12,2026112909,60355,11/29/2026,4400,LAC,3200,NE,visitor,1,DEV303010,3200,NE,Tommy DeVito,T.DeVito,https://static.www.nfl.com/image/upload/{formatInstructions}/league/kpw2uxlkjkqxd7ksychq,QB,16,188,22,17,1,2,
+2026,REG,12,2026113000,60356,11/30/2026,4900,TB,0750,CAR,home,1,MAY483453,4900,TB,Baker Mayfield,B.Mayfield,https://static.www.nfl.com/image/upload/{formatInstructions}/league/gjb8e69jtt1ffqf1afue,QB,6,323,46,31,2,1,
+2026,REG,12,2026113000,60356,11/30/2026,4900,TB,0750,CAR,visitor,1,YOU124763,0750,CAR,Bryce Young,B.Young,https://static.www.nfl.com/image/upload/{formatInstructions}/league/vcvhmxvxw2a3armle0af,QB,9,304,29,22,0,2,
