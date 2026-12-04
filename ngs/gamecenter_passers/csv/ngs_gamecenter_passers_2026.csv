@@ -455,3 +455,5 @@ season,season_type,week,game_id,game_key,game_date,home_team_id,home_team_abbr,v
 2026,REG,12,2026112909,60355,11/29/2026,4400,LAC,3200,NE,visitor,1,DEV303010,3200,NE,Tommy DeVito,T.DeVito,https://static.www.nfl.com/image/upload/{formatInstructions}/league/kpw2uxlkjkqxd7ksychq,QB,16,188,22,17,1,2,
 2026,REG,12,2026113000,60356,11/30/2026,4900,TB,0750,CAR,home,1,MAY483453,4900,TB,Baker Mayfield,B.Mayfield,https://static.www.nfl.com/image/upload/{formatInstructions}/league/gjb8e69jtt1ffqf1afue,QB,6,323,46,31,2,1,
 2026,REG,12,2026113000,60356,11/30/2026,4900,TB,0750,CAR,visitor,1,YOU124763,0750,CAR,Bryce Young,B.Young,https://static.www.nfl.com/image/upload/{formatInstructions}/league/vcvhmxvxw2a3armle0af,QB,9,304,29,22,0,2,
+2026,REG,13,2026120300,60357,12/03/2026,2510,LAR,2310,KC,home,1,STA134157,2510,LAR,Matthew Stafford,M.Stafford,https://static.www.nfl.com/image/upload/{formatInstructions}/league/jwpkjfrkzufdyh8u1mg7,QB,9,126,22,14,0,1,
+2026,REG,13,2026120300,60357,12/03/2026,2510,LAR,2310,KC,visitor,1,MAH401939,2310,KC,Patrick Mahomes,P.Mahomes,https://static.www.nfl.com/image/upload/{formatInstructions}/league/wdckwtob1lybvkmxnf7p,QB,15,315,43,28,2,0,
