@@ -483,3 +483,5 @@ season,season_type,week,game_id,game_key,game_date,home_team_id,home_team_abbr,v
 2026,REG,13,2026120611,60369,12/06/2026,3900,PIT,2120,HOU,visitor,1,STR702090,2120,HOU,C.J. Stroud,C.Stroud,https://static.www.nfl.com/image/upload/{formatInstructions}/league/tt4zrtxlhifaljhj0rn7,QB,7,238,39,25,1,1,
 2026,REG,13,2026120700,60370,12/07/2026,4600,SEA,1200,DAL,home,1,DAR466141,4600,SEA,Sam Darnold,S.Darnold,https://static.www.nfl.com/image/upload/{formatInstructions}/league/fyay8vruj0cqmhopufzk,QB,14,137,14,10,0,0,
 2026,REG,13,2026120700,60370,12/07/2026,4600,SEA,1200,DAL,visitor,1,PRE285723,1200,DAL,Dak Prescott,D.Prescott,https://static.www.nfl.com/image/upload/{formatInstructions}/league/yvscmqq1qki8zfsemmcd,QB,4,193,24,16,2,1,
+2026,REG,14,2026121000,60371,12/10/2026,3200,NE,3000,MIN,home,1,DEV303010,3200,NE,Tommy DeVito,T.DeVito,https://static.www.nfl.com/image/upload/{formatInstructions}/league/kpw2uxlkjkqxd7ksychq,QB,16,163,33,16,2,0,
+2026,REG,14,2026121000,60371,12/10/2026,3200,NE,3000,MIN,visitor,1,COU709400,3000,MIN,Kirk Cousins,K.Cousins,https://static.www.nfl.com/image/upload/{formatInstructions}/league/flrd5rbq2tiqee9qoddi,QB,8,266,38,24,2,0,
