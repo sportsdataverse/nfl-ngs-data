@@ -543,3 +543,5 @@ season,season_type,week,game_id,game_key,game_date,home_team_id,home_team_abbr,v
 2026,REG,15,2026122012,60399,12/20/2026,2520,LV,1400,DEN,visitor,1,NIX118212,1400,DEN,Bo Nix,B.Nix,https://static.www.nfl.com/image/upload/{formatInstructions}/league/zvo9xatffmqn9lnukpgk,QB,10,326,42,30,2,3,
 2026,REG,15,2026122013,60400,12/20/2026,3000,MIN,1540,DET,home,1,COU709400,3000,MIN,Kirk Cousins,K.Cousins,https://static.www.nfl.com/image/upload/{formatInstructions}/league/flrd5rbq2tiqee9qoddi,QB,8,262,44,35,2,3,
 2026,REG,15,2026122013,60400,12/20/2026,3000,MIN,1540,DET,visitor,1,GOF219636,1540,DET,Jared Goff,J.Goff,https://static.www.nfl.com/image/upload/{formatInstructions}/league/kaicbot8qhzrvddilbtp,QB,16,167,26,19,0,0,
+2026,REG,15,2026122100,60401,12/21/2026,2310,KC,3200,NE,home,1,MAH401939,2310,KC,Patrick Mahomes,P.Mahomes,https://static.www.nfl.com/image/upload/{formatInstructions}/league/wdckwtob1lybvkmxnf7p,QB,15,109,27,13,0,0,
+2026,REG,15,2026122100,60401,12/21/2026,2310,KC,3200,NE,visitor,1,DEV303010,3200,NE,Tommy DeVito,T.DeVito,https://static.www.nfl.com/image/upload/{formatInstructions}/league/kpw2uxlkjkqxd7ksychq,QB,16,255,36,23,0,2,
