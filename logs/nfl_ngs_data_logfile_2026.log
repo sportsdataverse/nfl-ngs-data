@@ -1,131 +1,147 @@
-=== season 2026  2026-12-23 19:17:59Z  raw=https://raw.githubusercontent.com/sportsdataverse/nfl-ngs-raw/main ===
+=== season 2026  2026-12-24 12:48:38Z  raw=https://raw.githubusercontent.com/sportsdataverse/nfl-ngs-raw/main ===
 ::group::ngs_data_build schedules 2026
-2026-12-23 19:18:01 [INFO] ngs_data_build: schedules 2026: build starting (raw=https://raw.githubusercontent.com/sportsdataverse/nfl-ngs-raw/main via http)
-2026-12-23 19:18:01 [INFO] ngs_data_build: wrote ngs_schedule_2026.parquet (22.1KB), ngs_schedule_2026.csv (82.5KB), 321 rows x 30 cols; manifest ngs_schedules_in_data_repo.csv
-2026-12-23 19:18:04 [INFO] ngs_data_build: schedules 2026: unchanged on nfl_ngs_schedules -- skipped
-2026-12-23 19:18:04 [INFO] ngs_data_build: schedules 2026: done -- 321 rows x 30 cols in 2.9s
-2026-12-23 19:18:04 [INFO] ngs_data_build: schedules 2026: season complete -- 321 rows
-stage schedules elapsed=5s
+2026-12-24 12:48:43 [INFO] ngs_data_build: schedules 2026: build starting (raw=https://raw.githubusercontent.com/sportsdataverse/nfl-ngs-raw/main via http)
+2026-12-24 12:48:44 [INFO] ngs_data_build: wrote ngs_schedule_2026.parquet (22.1KB), ngs_schedule_2026.csv (82.5KB), 321 rows x 30 cols; manifest ngs_schedules_in_data_repo.csv
+2026-12-24 12:48:45 [INFO] ngs_data_build: schedules 2026: unchanged on nfl_ngs_schedules -- skipped
+2026-12-24 12:48:45 [INFO] ngs_data_build: schedules 2026: done -- 321 rows x 30 cols in 1.5s
+2026-12-24 12:48:45 [INFO] ngs_data_build: schedules 2026: season complete -- 321 rows
+stage schedules elapsed=7s
 ::endgroup::
 ::group::ngs_data_build teams 2026
-2026-12-23 19:18:06 [INFO] ngs_data_build: teams 2026: build starting (raw=https://raw.githubusercontent.com/sportsdataverse/nfl-ngs-raw/main via http)
-2026-12-23 19:18:06 [INFO] ngs_data_build: wrote ngs_teams_2026.parquet (12.7KB), ngs_teams_2026.csv (11.2KB), 34 rows x 20 cols; manifest ngs_teams_in_data_repo.csv
-2026-12-23 19:18:06 [INFO] ngs_data_build: teams 2026: unchanged on nfl_ngs_teams -- skipped
-2026-12-23 19:18:06 [INFO] ngs_data_build: teams 2026: done -- 34 rows x 20 cols in 0.4s
-2026-12-23 19:18:06 [INFO] ngs_data_build: teams 2026: season complete -- 34 rows
+2026-12-24 12:48:47 [INFO] ngs_data_build: teams 2026: build starting (raw=https://raw.githubusercontent.com/sportsdataverse/nfl-ngs-raw/main via http)
+2026-12-24 12:48:47 [INFO] ngs_data_build: wrote ngs_teams_2026.parquet (12.7KB), ngs_teams_2026.csv (11.2KB), 34 rows x 20 cols; manifest ngs_teams_in_data_repo.csv
+2026-12-24 12:48:47 [INFO] ngs_data_build: teams 2026: unchanged on nfl_ngs_teams -- skipped
+2026-12-24 12:48:47 [INFO] ngs_data_build: teams 2026: done -- 34 rows x 20 cols in 0.5s
+2026-12-24 12:48:47 [INFO] ngs_data_build: teams 2026: season complete -- 34 rows
 stage teams elapsed=3s
 ::endgroup::
 ::group::ngs_data_build passing 2026
-2026-12-23 19:18:08 [INFO] ngs_data_build: passing 2026: build starting (raw=https://raw.githubusercontent.com/sportsdataverse/nfl-ngs-raw/main via http)
-2026-12-23 19:18:10 [INFO] ngs_data_build: wrote ngs_passing_2026.parquet (90.2KB), ngs_passing_2026.csv (321.9KB), 635 rows x 48 cols; manifest ngs_passing_in_data_repo.csv
-2026-12-23 19:18:11 [INFO] ngs_data_build: passing 2026: unchanged on nfl_ngs_passing -- skipped
-2026-12-23 19:18:11 [INFO] ngs_data_build: passing 2026: done -- 635 rows x 48 cols in 2.2s
-2026-12-23 19:18:11 [INFO] ngs_data_build: passing 2026: season complete -- 635 rows
-stage passing elapsed=4s
+2026-12-24 12:48:49 [INFO] ngs_data_build: passing 2026: build starting (raw=https://raw.githubusercontent.com/sportsdataverse/nfl-ngs-raw/main via http)
+2026-12-24 12:48:57 [INFO] ngs_data_build: wrote ngs_passing_2026.parquet (90.2KB), ngs_passing_2026.csv (321.9KB), 635 rows x 48 cols; manifest ngs_passing_in_data_repo.csv
+2026-12-24 12:48:57 [INFO] ngs_data_build: uploading ngs_passing_2026.csv (321.9KB) -> sportsdataverse/sportsdataverse-data:nfl_ngs_passing
+2026-12-24 12:49:00 [INFO] ngs_data_build: uploading ngs_passing_in_data_repo.csv (1.2KB) -> sportsdataverse/sportsdataverse-data:nfl_ngs_passing
+2026-12-24 12:49:02 [INFO] ngs_data_build: uploading ngs_passing_2026.parquet (90.2KB) -> sportsdataverse/sportsdataverse-data:nfl_ngs_passing
+2026-12-24 12:49:11 [INFO] ngs_data_build: stamped nfl_ngs_passing with timestamp.txt, timestamp.json, package_function.txt, package_function.json
+2026-12-24 12:49:11 [INFO] ngs_data_build: passing 2026: done -- 635 rows x 48 cols in 22.0s
+2026-12-24 12:49:11 [INFO] ngs_data_build: passing 2026: season complete -- 635 rows
+stage passing elapsed=23s
 ::endgroup::
 ::group::ngs_data_build rushing 2026
-2026-12-23 19:18:13 [INFO] ngs_data_build: rushing 2026: build starting (raw=https://raw.githubusercontent.com/sportsdataverse/nfl-ngs-raw/main via http)
-2026-12-23 19:18:14 [INFO] ngs_data_build: wrote ngs_rushing_2026.parquet (66.2KB), ngs_rushing_2026.csv (258.6KB), 634 rows x 39 cols; manifest ngs_rushing_in_data_repo.csv
-2026-12-23 19:18:15 [INFO] ngs_data_build: rushing 2026: unchanged on nfl_ngs_rushing -- skipped
-2026-12-23 19:18:15 [INFO] ngs_data_build: rushing 2026: done -- 634 rows x 39 cols in 2.0s
-2026-12-23 19:18:15 [INFO] ngs_data_build: rushing 2026: season complete -- 634 rows
-stage rushing elapsed=4s
+2026-12-24 12:49:13 [INFO] ngs_data_build: rushing 2026: build starting (raw=https://raw.githubusercontent.com/sportsdataverse/nfl-ngs-raw/main via http)
+2026-12-24 12:49:17 [INFO] ngs_data_build: wrote ngs_rushing_2026.parquet (66.2KB), ngs_rushing_2026.csv (258.6KB), 634 rows x 39 cols; manifest ngs_rushing_in_data_repo.csv
+2026-12-24 12:49:17 [INFO] ngs_data_build: uploading ngs_rushing_2026.csv (258.6KB) -> sportsdataverse/sportsdataverse-data:nfl_ngs_rushing
+2026-12-24 12:49:19 [INFO] ngs_data_build: uploading ngs_rushing_in_data_repo.csv (1.2KB) -> sportsdataverse/sportsdataverse-data:nfl_ngs_rushing
+2026-12-24 12:49:21 [INFO] ngs_data_build: uploading ngs_rushing_2026.parquet (66.2KB) -> sportsdataverse/sportsdataverse-data:nfl_ngs_rushing
+2026-12-24 12:49:30 [INFO] ngs_data_build: stamped nfl_ngs_rushing with timestamp.txt, timestamp.json, package_function.txt, package_function.json
+2026-12-24 12:49:30 [INFO] ngs_data_build: rushing 2026: done -- 634 rows x 39 cols in 17.2s
+2026-12-24 12:49:30 [INFO] ngs_data_build: rushing 2026: season complete -- 634 rows
+stage rushing elapsed=20s
 ::endgroup::
 ::group::ngs_data_build receiving 2026
-2026-12-23 19:18:17 [INFO] ngs_data_build: receiving 2026: build starting (raw=https://raw.githubusercontent.com/sportsdataverse/nfl-ngs-raw/main via http)
-2026-12-23 19:18:19 [INFO] ngs_data_build: wrote ngs_receiving_2026.parquet (130.9KB), ngs_receiving_2026.csv (568.0KB), 1389 rows x 41 cols; manifest ngs_receiving_in_data_repo.csv
-2026-12-23 19:18:19 [INFO] ngs_data_build: receiving 2026: unchanged on nfl_ngs_receiving -- skipped
-2026-12-23 19:18:19 [INFO] ngs_data_build: receiving 2026: done -- 1389 rows x 41 cols in 2.8s
-2026-12-23 19:18:19 [INFO] ngs_data_build: receiving 2026: season complete -- 1389 rows
-stage receiving elapsed=5s
+2026-12-24 12:49:32 [INFO] ngs_data_build: receiving 2026: build starting (raw=https://raw.githubusercontent.com/sportsdataverse/nfl-ngs-raw/main via http)
+2026-12-24 12:49:37 [INFO] ngs_data_build: wrote ngs_receiving_2026.parquet (130.9KB), ngs_receiving_2026.csv (568.0KB), 1389 rows x 41 cols; manifest ngs_receiving_in_data_repo.csv
+2026-12-24 12:49:38 [INFO] ngs_data_build: uploading ngs_receiving_2026.csv (568.0KB) -> sportsdataverse/sportsdataverse-data:nfl_ngs_receiving
+2026-12-24 12:49:40 [INFO] ngs_data_build: uploading ngs_receiving_in_data_repo.csv (1.2KB) -> sportsdataverse/sportsdataverse-data:nfl_ngs_receiving
+2026-12-24 12:49:41 [INFO] ngs_data_build: uploading ngs_receiving_2026.parquet (130.9KB) -> sportsdataverse/sportsdataverse-data:nfl_ngs_receiving
+2026-12-24 12:49:50 [INFO] ngs_data_build: stamped nfl_ngs_receiving with timestamp.txt, timestamp.json, package_function.txt, package_function.json
+2026-12-24 12:49:50 [INFO] ngs_data_build: receiving 2026: done -- 1389 rows x 41 cols in 18.1s
+2026-12-24 12:49:50 [INFO] ngs_data_build: receiving 2026: season complete -- 1389 rows
+stage receiving elapsed=19s
 ::endgroup::
 ::group::ngs_data_build statboard_leaders 2026
-2026-12-23 19:18:21 [INFO] ngs_data_build: statboard_leaders 2026: build starting (raw=https://raw.githubusercontent.com/sportsdataverse/nfl-ngs-raw/main via http)
-2026-12-23 19:18:22 [INFO] ngs_data_build: wrote ngs_statboard_leaders_2026.parquet (27.8KB), ngs_statboard_leaders_2026.csv (15.8KB), 70 rows x 57 cols; manifest ngs_statboard_leaders_in_data_repo.csv
-2026-12-23 19:18:22 [INFO] ngs_data_build: statboard_leaders 2026: unchanged on nfl_ngs_statboard_leaders -- skipped
-2026-12-23 19:18:22 [INFO] ngs_data_build: statboard_leaders 2026: done -- 70 rows x 57 cols in 0.5s
-2026-12-23 19:18:22 [INFO] ngs_data_build: statboard_leaders 2026: season complete -- 70 rows
-stage statboard_leaders elapsed=2s
+2026-12-24 12:49:52 [INFO] ngs_data_build: statboard_leaders 2026: build starting (raw=https://raw.githubusercontent.com/sportsdataverse/nfl-ngs-raw/main via http)
+2026-12-24 12:49:52 [INFO] ngs_data_build: wrote ngs_statboard_leaders_2026.parquet (27.8KB), ngs_statboard_leaders_2026.csv (15.8KB), 70 rows x 57 cols; manifest ngs_statboard_leaders_in_data_repo.csv
+2026-12-24 12:49:53 [INFO] ngs_data_build: statboard_leaders 2026: unchanged on nfl_ngs_statboard_leaders -- skipped
+2026-12-24 12:49:53 [INFO] ngs_data_build: statboard_leaders 2026: done -- 70 rows x 57 cols in 0.8s
+2026-12-24 12:49:53 [INFO] ngs_data_build: statboard_leaders 2026: season complete -- 70 rows
+stage statboard_leaders elapsed=3s
 ::endgroup::
 ::group::ngs_data_build leaders 2026
-2026-12-23 19:18:24 [INFO] ngs_data_build: leaders 2026: build starting (raw=https://raw.githubusercontent.com/sportsdataverse/nfl-ngs-raw/main via http)
-2026-12-23 19:18:37 [INFO] ngs_data_build: wrote ngs_leaders_2026.parquet (313.6KB), ngs_leaders_2026.csv (1.6MB), 2749 rows x 106 cols; manifest ngs_leaders_in_data_repo.csv
-2026-12-23 19:18:37 [INFO] ngs_data_build: leaders 2026: unchanged on nfl_ngs_leaders -- skipped
-2026-12-23 19:18:37 [INFO] ngs_data_build: leaders 2026: done -- 2749 rows x 106 cols in 13.2s
-2026-12-23 19:18:37 [INFO] ngs_data_build: leaders 2026: season complete -- 2749 rows
-stage leaders elapsed=15s
+2026-12-24 12:49:55 [INFO] ngs_data_build: leaders 2026: build starting (raw=https://raw.githubusercontent.com/sportsdataverse/nfl-ngs-raw/main via http)
+2026-12-24 12:50:51 [INFO] ngs_data_build: wrote ngs_leaders_2026.parquet (313.6KB), ngs_leaders_2026.csv (1.6MB), 2749 rows x 106 cols; manifest ngs_leaders_in_data_repo.csv
+2026-12-24 12:50:51 [INFO] ngs_data_build: uploading ngs_leaders_2026.csv (1.6MB) -> sportsdataverse/sportsdataverse-data:nfl_ngs_leaders
+2026-12-24 12:50:54 [INFO] ngs_data_build: uploading ngs_leaders_in_data_repo.csv (1.2KB) -> sportsdataverse/sportsdataverse-data:nfl_ngs_leaders
+2026-12-24 12:50:56 [INFO] ngs_data_build: uploading ngs_leaders_2026.parquet (313.6KB) -> sportsdataverse/sportsdataverse-data:nfl_ngs_leaders
+2026-12-24 12:51:07 [INFO] ngs_data_build: stamped nfl_ngs_leaders with timestamp.txt, timestamp.json, package_function.txt, package_function.json
+2026-12-24 12:51:07 [INFO] ngs_data_build: leaders 2026: done -- 2749 rows x 106 cols in 72.1s
+2026-12-24 12:51:07 [INFO] ngs_data_build: leaders 2026: season complete -- 2749 rows
+stage leaders elapsed=74s
 ::endgroup::
 ::group::ngs_data_build gamecenter_passers 2026
-2026-12-23 19:18:39 [INFO] ngs_data_build: gamecenter_passers 2026: build starting (raw=https://raw.githubusercontent.com/sportsdataverse/nfl-ngs-raw/main via http)
-2026-12-23 19:19:00 [INFO] ngs_data_build: wrote ngs_gamecenter_passers_2026.parquet (23.2KB), ngs_gamecenter_passers_2026.csv (114.9KB), 546 rows x 26 cols; manifest ngs_gamecenter_passers_in_data_repo.csv
-2026-12-23 19:19:00 [INFO] ngs_data_build: gamecenter_passers 2026: unchanged on nfl_ngs_gamecenter_passers -- skipped
-2026-12-23 19:19:00 [INFO] ngs_data_build: gamecenter_passers 2026: done -- 546 rows x 26 cols in 21.1s
-2026-12-23 19:19:00 [INFO] ngs_data_build: gamecenter_passers 2026: season complete -- 546 rows
-stage gamecenter_passers elapsed=23s
+2026-12-24 12:51:08 [INFO] ngs_data_build: gamecenter_passers 2026: build starting (raw=https://raw.githubusercontent.com/sportsdataverse/nfl-ngs-raw/main via http)
+2026-12-24 12:51:46 [INFO] ngs_data_build: wrote ngs_gamecenter_passers_2026.parquet (23.2KB), ngs_gamecenter_passers_2026.csv (114.9KB), 546 rows x 26 cols; manifest ngs_gamecenter_passers_in_data_repo.csv
+2026-12-24 12:51:46 [INFO] ngs_data_build: gamecenter_passers 2026: unchanged on nfl_ngs_gamecenter_passers -- skipped
+2026-12-24 12:51:46 [INFO] ngs_data_build: gamecenter_passers 2026: done -- 546 rows x 26 cols in 37.8s
+2026-12-24 12:51:46 [INFO] ngs_data_build: gamecenter_passers 2026: season complete -- 546 rows
+stage gamecenter_passers elapsed=39s
 ::endgroup::
 ::group::ngs_data_build gamecenter_rushers 2026
-2026-12-23 19:19:02 [INFO] ngs_data_build: gamecenter_rushers 2026: build starting (raw=https://raw.githubusercontent.com/sportsdataverse/nfl-ngs-raw/main via http)
-2026-12-23 19:19:02 [INFO] ngs_data_build: wrote ngs_gamecenter_rushers_2026.parquet (272.9KB), ngs_gamecenter_rushers_2026.csv (877.3KB), 1613 rows x 99 cols; manifest ngs_gamecenter_rushers_in_data_repo.csv
-2026-12-23 19:19:03 [INFO] ngs_data_build: gamecenter_rushers 2026: unchanged on nfl_ngs_gamecenter_rushers -- skipped
-2026-12-23 19:19:03 [INFO] ngs_data_build: gamecenter_rushers 2026: done -- 1613 rows x 99 cols in 0.6s
-2026-12-23 19:19:03 [INFO] ngs_data_build: gamecenter_rushers 2026: season complete -- 1613 rows
+2026-12-24 12:51:48 [INFO] ngs_data_build: gamecenter_rushers 2026: build starting (raw=https://raw.githubusercontent.com/sportsdataverse/nfl-ngs-raw/main via http)
+2026-12-24 12:51:48 [INFO] ngs_data_build: wrote ngs_gamecenter_rushers_2026.parquet (272.9KB), ngs_gamecenter_rushers_2026.csv (877.3KB), 1613 rows x 99 cols; manifest ngs_gamecenter_rushers_in_data_repo.csv
+2026-12-24 12:51:49 [INFO] ngs_data_build: gamecenter_rushers 2026: unchanged on nfl_ngs_gamecenter_rushers -- skipped
+2026-12-24 12:51:49 [INFO] ngs_data_build: gamecenter_rushers 2026: done -- 1613 rows x 99 cols in 0.7s
+2026-12-24 12:51:49 [INFO] ngs_data_build: gamecenter_rushers 2026: season complete -- 1613 rows
 stage gamecenter_rushers elapsed=3s
 ::endgroup::
 ::group::ngs_data_build gamecenter_receivers 2026
-2026-12-23 19:19:04 [INFO] ngs_data_build: gamecenter_receivers 2026: build starting (raw=https://raw.githubusercontent.com/sportsdataverse/nfl-ngs-raw/main via http)
-2026-12-23 19:19:05 [INFO] ngs_data_build: wrote ngs_gamecenter_receivers_2026.parquet (99.9KB), ngs_gamecenter_receivers_2026.csv (724.8KB), 2661 rows x 31 cols; manifest ngs_gamecenter_receivers_in_data_repo.csv
-2026-12-23 19:19:05 [INFO] ngs_data_build: gamecenter_receivers 2026: unchanged on nfl_ngs_gamecenter_receivers -- skipped
-2026-12-23 19:19:05 [INFO] ngs_data_build: gamecenter_receivers 2026: done -- 2661 rows x 31 cols in 0.5s
-2026-12-23 19:19:05 [INFO] ngs_data_build: gamecenter_receivers 2026: season complete -- 2661 rows
+2026-12-24 12:51:51 [INFO] ngs_data_build: gamecenter_receivers 2026: build starting (raw=https://raw.githubusercontent.com/sportsdataverse/nfl-ngs-raw/main via http)
+2026-12-24 12:51:51 [INFO] ngs_data_build: wrote ngs_gamecenter_receivers_2026.parquet (99.9KB), ngs_gamecenter_receivers_2026.csv (724.8KB), 2661 rows x 31 cols; manifest ngs_gamecenter_receivers_in_data_repo.csv
+2026-12-24 12:51:51 [INFO] ngs_data_build: gamecenter_receivers 2026: unchanged on nfl_ngs_gamecenter_receivers -- skipped
+2026-12-24 12:51:51 [INFO] ngs_data_build: gamecenter_receivers 2026: done -- 2661 rows x 31 cols in 0.6s
+2026-12-24 12:51:51 [INFO] ngs_data_build: gamecenter_receivers 2026: season complete -- 2661 rows
 stage gamecenter_receivers elapsed=2s
 ::endgroup::
 ::group::ngs_data_build gamecenter_pass_rushers 2026
-2026-12-23 19:19:07 [INFO] ngs_data_build: gamecenter_pass_rushers 2026: build starting (raw=https://raw.githubusercontent.com/sportsdataverse/nfl-ngs-raw/main via http)
-2026-12-23 19:19:07 [INFO] ngs_data_build: wrote ngs_gamecenter_pass_rushers_2026.parquet (68.6KB), ngs_gamecenter_pass_rushers_2026.csv (551.2KB), 2184 rows x 28 cols; manifest ngs_gamecenter_pass_rushers_in_data_repo.csv
-2026-12-23 19:19:07 [INFO] ngs_data_build: gamecenter_pass_rushers 2026: unchanged on nfl_ngs_gamecenter_pass_rushers -- skipped
-2026-12-23 19:19:07 [INFO] ngs_data_build: gamecenter_pass_rushers 2026: done -- 2184 rows x 28 cols in 0.4s
-2026-12-23 19:19:07 [INFO] ngs_data_build: gamecenter_pass_rushers 2026: season complete -- 2184 rows
+2026-12-24 12:51:53 [INFO] ngs_data_build: gamecenter_pass_rushers 2026: build starting (raw=https://raw.githubusercontent.com/sportsdataverse/nfl-ngs-raw/main via http)
+2026-12-24 12:51:53 [INFO] ngs_data_build: wrote ngs_gamecenter_pass_rushers_2026.parquet (68.6KB), ngs_gamecenter_pass_rushers_2026.csv (551.2KB), 2184 rows x 28 cols; manifest ngs_gamecenter_pass_rushers_in_data_repo.csv
+2026-12-24 12:51:54 [INFO] ngs_data_build: gamecenter_pass_rushers 2026: unchanged on nfl_ngs_gamecenter_pass_rushers -- skipped
+2026-12-24 12:51:54 [INFO] ngs_data_build: gamecenter_pass_rushers 2026: done -- 2184 rows x 28 cols in 0.6s
+2026-12-24 12:51:54 [INFO] ngs_data_build: gamecenter_pass_rushers 2026: season complete -- 2184 rows
 stage gamecenter_pass_rushers elapsed=3s
 ::endgroup::
 ::group::ngs_data_build gamecenter_leaders 2026
-2026-12-23 19:19:09 [INFO] ngs_data_build: gamecenter_leaders 2026: build starting (raw=https://raw.githubusercontent.com/sportsdataverse/nfl-ngs-raw/main via http)
-2026-12-23 19:19:10 [INFO] ngs_data_build: wrote ngs_gamecenter_leaders_2026.parquet (62.3KB), ngs_gamecenter_leaders_2026.csv (362.7KB), 1571 rows x 24 cols; manifest ngs_gamecenter_leaders_in_data_repo.csv
-2026-12-23 19:19:10 [INFO] ngs_data_build: gamecenter_leaders 2026: unchanged on nfl_ngs_gamecenter_leaders -- skipped
-2026-12-23 19:19:10 [INFO] ngs_data_build: gamecenter_leaders 2026: done -- 1571 rows x 24 cols in 0.4s
-2026-12-23 19:19:10 [INFO] ngs_data_build: gamecenter_leaders 2026: season complete -- 1571 rows
+2026-12-24 12:51:55 [INFO] ngs_data_build: gamecenter_leaders 2026: build starting (raw=https://raw.githubusercontent.com/sportsdataverse/nfl-ngs-raw/main via http)
+2026-12-24 12:51:55 [INFO] ngs_data_build: wrote ngs_gamecenter_leaders_2026.parquet (62.3KB), ngs_gamecenter_leaders_2026.csv (362.7KB), 1571 rows x 24 cols; manifest ngs_gamecenter_leaders_in_data_repo.csv
+2026-12-24 12:51:56 [INFO] ngs_data_build: gamecenter_leaders 2026: unchanged on nfl_ngs_gamecenter_leaders -- skipped
+2026-12-24 12:51:56 [INFO] ngs_data_build: gamecenter_leaders 2026: done -- 1571 rows x 24 cols in 0.6s
+2026-12-24 12:51:56 [INFO] ngs_data_build: gamecenter_leaders 2026: season complete -- 1571 rows
 stage gamecenter_leaders elapsed=2s
 ::endgroup::
 ::group::ngs_data_build highlights 2026
-2026-12-23 19:19:12 [INFO] ngs_data_build: highlights 2026: build starting (raw=https://raw.githubusercontent.com/sportsdataverse/nfl-ngs-raw/main via http)
-2026-12-23 19:19:14 [INFO] ngs_data_build: wrote ngs_highlights_2026.parquet (165.9KB), ngs_highlights_2026.csv (784.4KB), 2583 rows x 39 cols; manifest ngs_highlights_in_data_repo.csv
-2026-12-23 19:19:15 [INFO] ngs_data_build: highlights 2026: unchanged on nfl_ngs_highlights -- skipped
-2026-12-23 19:19:15 [INFO] ngs_data_build: highlights 2026: done -- 2583 rows x 39 cols in 2.8s
-2026-12-23 19:19:15 [INFO] ngs_data_build: highlights 2026: season complete -- 2583 rows
-stage highlights elapsed=5s
+2026-12-24 12:51:58 [INFO] ngs_data_build: highlights 2026: build starting (raw=https://raw.githubusercontent.com/sportsdataverse/nfl-ngs-raw/main via http)
+2026-12-24 12:52:47 [INFO] ngs_data_build: wrote ngs_highlights_2026.parquet (165.9KB), ngs_highlights_2026.csv (784.4KB), 2583 rows x 39 cols; manifest ngs_highlights_in_data_repo.csv
+2026-12-24 12:52:47 [INFO] ngs_data_build: highlights 2026: unchanged on nfl_ngs_highlights -- skipped
+2026-12-24 12:52:47 [INFO] ngs_data_build: highlights 2026: done -- 2583 rows x 39 cols in 49.8s
+2026-12-24 12:52:47 [INFO] ngs_data_build: highlights 2026: season complete -- 2583 rows
+stage highlights elapsed=52s
 ::endgroup::
 ::group::ngs_data_build highlight_participation 2026
-2026-12-23 19:19:17 [INFO] ngs_data_build: highlight_participation 2026: build starting (raw=https://raw.githubusercontent.com/sportsdataverse/nfl-ngs-raw/main via http)
-2026-12-23 19:22:41 [INFO] ngs_data_build: wrote ngs_highlight_participation_2026.parquet (1.3MB), ngs_highlight_participation_2026.csv (20.3MB), 56822 rows x 45 cols; manifest ngs_highlight_participation_in_data_repo.csv
-2026-12-23 19:22:41 [INFO] ngs_data_build: highlight_participation 2026: unchanged on nfl_ngs_highlight_participation -- skipped
-2026-12-23 19:22:41 [INFO] ngs_data_build: highlight_participation 2026: done -- 56822 rows x 45 cols in 204.3s
-2026-12-23 19:22:41 [INFO] ngs_data_build: highlight_participation 2026: season complete -- 56822 rows
-stage highlight_participation elapsed=206s
+2026-12-24 12:52:49 [INFO] ngs_data_build: highlight_participation 2026: build starting (raw=https://raw.githubusercontent.com/sportsdataverse/nfl-ngs-raw/main via http)
+2026-12-24 13:09:04 [WARNING] ngs_data_build: highlight_participation 2026: 1 listed plays have no raw payload yet
+2026-12-24 13:09:05 [INFO] ngs_data_build: wrote ngs_highlight_participation_2026.parquet (1.3MB), ngs_highlight_participation_2026.csv (20.3MB), 56800 rows x 45 cols; manifest ngs_highlight_participation_in_data_repo.csv
+2026-12-24 13:09:05 [INFO] ngs_data_build: uploading ngs_highlight_participation_2026.csv (20.3MB) -> sportsdataverse/sportsdataverse-data:nfl_ngs_highlight_participation
+2026-12-24 13:09:08 [INFO] ngs_data_build: uploading ngs_highlight_participation_in_data_repo.csv (993B) -> sportsdataverse/sportsdataverse-data:nfl_ngs_highlight_participation
+2026-12-24 13:09:10 [INFO] ngs_data_build: uploading ngs_highlight_participation_2026.parquet (1.3MB) -> sportsdataverse/sportsdataverse-data:nfl_ngs_highlight_participation
+2026-12-24 13:09:21 [INFO] ngs_data_build: stamped nfl_ngs_highlight_participation with timestamp.txt, timestamp.json, package_function.txt, package_function.json
+2026-12-24 13:09:21 [INFO] ngs_data_build: highlight_participation 2026: done -- 56800 rows x 45 cols in 991.9s
+2026-12-24 13:09:21 [INFO] ngs_data_build: highlight_participation 2026: season complete -- 56800 rows
+stage highlight_participation elapsed=993s
 ::endgroup::
 ::group::ngs_data_build highlight_events 2026
-2026-12-23 19:22:43 [INFO] ngs_data_build: highlight_events 2026: build starting (raw=https://raw.githubusercontent.com/sportsdataverse/nfl-ngs-raw/main via http)
-2026-12-23 19:26:32 [INFO] ngs_data_build: wrote ngs_highlight_events_2026.parquet (111.8KB), ngs_highlight_events_2026.csv (1.8MB), 24121 rows x 9 cols; manifest ngs_highlight_events_in_data_repo.csv
-2026-12-23 19:26:32 [INFO] ngs_data_build: highlight_events 2026: unchanged on nfl_ngs_highlight_events -- skipped
-2026-12-23 19:26:32 [INFO] ngs_data_build: highlight_events 2026: done -- 24121 rows x 9 cols in 229.2s
-2026-12-23 19:26:32 [INFO] ngs_data_build: highlight_events 2026: season complete -- 24121 rows
-stage highlight_events elapsed=232s
+2026-12-24 13:09:23 [INFO] ngs_data_build: highlight_events 2026: build starting (raw=https://raw.githubusercontent.com/sportsdataverse/nfl-ngs-raw/main via http)
+2026-12-24 13:17:51 [INFO] ngs_data_build: wrote ngs_highlight_events_2026.parquet (111.8KB), ngs_highlight_events_2026.csv (1.8MB), 24121 rows x 9 cols; manifest ngs_highlight_events_in_data_repo.csv
+2026-12-24 13:17:51 [INFO] ngs_data_build: highlight_events 2026: unchanged on nfl_ngs_highlight_events -- skipped
+2026-12-24 13:17:51 [INFO] ngs_data_build: highlight_events 2026: done -- 24121 rows x 9 cols in 508.5s
+2026-12-24 13:17:51 [INFO] ngs_data_build: highlight_events 2026: season complete -- 24121 rows
+stage highlight_events elapsed=511s
 ::endgroup::
 ::group::ngs_data_build highlight_tracking 2026
-2026-12-23 19:26:34 [INFO] ngs_data_build: highlight_tracking 2026: build starting (raw=https://raw.githubusercontent.com/sportsdataverse/nfl-ngs-raw/main via http)
-2026-12-23 19:27:06 [INFO] ngs_data_build: wrote ngs_highlight_tracking_2026.parquet (127.4MB), 16351483 rows x 15 cols; manifest ngs_highlight_tracking_in_data_repo.csv [release-only staging]
-2026-12-23 19:27:06 [INFO] ngs_data_build: highlight_tracking 2026: unchanged on nfl_ngs_highlight_tracking -- skipped
-2026-12-23 19:27:06 [INFO] ngs_data_build: highlight_tracking 2026: done -- 16351483 rows x 15 cols in 32.1s
-2026-12-23 19:27:06 [INFO] ngs_data_build: highlight_tracking 2026: season complete -- 16351483 rows
-stage highlight_tracking elapsed=34s
+2026-12-24 13:17:53 [INFO] ngs_data_build: highlight_tracking 2026: build starting (raw=https://raw.githubusercontent.com/sportsdataverse/nfl-ngs-raw/main via http)
+2026-12-24 13:18:22 [INFO] ngs_data_build: wrote ngs_highlight_tracking_2026.parquet (127.4MB), 16351483 rows x 15 cols; manifest ngs_highlight_tracking_in_data_repo.csv [release-only staging]
+2026-12-24 13:18:22 [INFO] ngs_data_build: highlight_tracking 2026: unchanged on nfl_ngs_highlight_tracking -- skipped
+2026-12-24 13:18:22 [INFO] ngs_data_build: highlight_tracking 2026: done -- 16351483 rows x 15 cols in 29.3s
+2026-12-24 13:18:22 [INFO] ngs_data_build: highlight_tracking 2026: season complete -- 16351483 rows
+stage highlight_tracking elapsed=31s
 ::endgroup::
 season 2026 EXIT=0
 pushed: NGS Data Update (Start: 2026 End: 2026) (attempt 1)
