@@ -545,3 +545,5 @@ season,season_type,week,game_id,game_key,game_date,home_team_id,home_team_abbr,v
 2026,REG,15,2026122013,60400,12/20/2026,3000,MIN,1540,DET,visitor,1,GOF219636,1540,DET,Jared Goff,J.Goff,https://static.www.nfl.com/image/upload/{formatInstructions}/league/kaicbot8qhzrvddilbtp,QB,16,167,26,19,0,0,
 2026,REG,15,2026122100,60401,12/21/2026,2310,KC,3200,NE,home,1,MAH401939,2310,KC,Patrick Mahomes,P.Mahomes,https://static.www.nfl.com/image/upload/{formatInstructions}/league/wdckwtob1lybvkmxnf7p,QB,15,109,27,13,0,0,
 2026,REG,15,2026122100,60401,12/21/2026,2310,KC,3200,NE,visitor,1,DEV303010,3200,NE,Tommy DeVito,T.DeVito,https://static.www.nfl.com/image/upload/{formatInstructions}/league/kpw2uxlkjkqxd7ksychq,QB,16,255,36,23,0,2,
+2026,REG,16,2026122400,60402,12/24/2026,3700,PHI,2120,HOU,home,1,MCK156404,3700,PHI,Tanner McKee,T.McKee,https://static.www.nfl.com/image/upload/{formatInstructions}/league/oveivzhzv13jrfvkp8zg,QB,16,119,26,14,0,0,
+2026,REG,16,2026122400,60402,12/24/2026,3700,PHI,2120,HOU,visitor,1,STR702090,2120,HOU,C.J. Stroud,C.Stroud,https://static.www.nfl.com/image/upload/{formatInstructions}/league/tt4zrtxlhifaljhj0rn7,QB,7,114,28,16,0,2,
