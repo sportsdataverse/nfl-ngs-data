@@ -40,8 +40,8 @@ files should exist, and fetches those.
 | [`nfl_ngs_passing`](https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nfl_ngs_passing) | `passing` | player, season type and week | 2016 to current |
 | [`nfl_ngs_rushing`](https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nfl_ngs_rushing) | `rushing` | player, season type and week | 2016 to current |
 | [`nfl_ngs_receiving`](https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nfl_ngs_receiving) | `receiving` | player, season type and week | 2016 to current |
-| [`nfl_ngs_statboard_leaders`](https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nfl_ngs_statboard_leaders) | `statboard_leaders` | category and rank, season totals | 2016 to current |
-| [`nfl_ngs_leaders`](https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nfl_ngs_leaders) | `leaders` | leaderboard, scope, week and rank | 2016 to current |
+| [`nfl_ngs_statboard_leaders`](https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nfl_ngs_statboard_leaders) | `statboard_leaders` | season type, category and rank, season totals | 2016 to current |
+| [`nfl_ngs_leaders`](https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nfl_ngs_leaders) | `leaders` | season type, leaderboard, scope, week and rank | 2016 to current |
 | [`nfl_ngs_gamecenter_passers`](https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nfl_ngs_gamecenter_passers) | `gamecenter_passers` | game and team | 2009 to current |
 | [`nfl_ngs_gamecenter_rushers`](https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nfl_ngs_gamecenter_rushers) | `gamecenter_rushers` | game, team and rank | 2015 to current |
 | [`nfl_ngs_gamecenter_receivers`](https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nfl_ngs_gamecenter_receivers) | `gamecenter_receivers` | game, team and rank | 2015 to current |
@@ -52,15 +52,18 @@ files should exist, and fetches those.
 | [`nfl_ngs_highlight_events`](https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nfl_ngs_highlight_events) | `highlight_events` | tracked event in a highlight play | 2018 to current |
 | [`nfl_ngs_highlight_tracking`](https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nfl_ngs_highlight_tracking) | `highlight_tracking` | player (or the ball) and sample in a highlight play | 2018 to current |
 
-- Files are `{name}_{season}.parquet` and `.csv`, for example `ngs_passing_2025.parquet`. Highlight tracking is
+- Files are `{name}_{season}.parquet` and `.csv`, for example `ngs_passing_2025.parquet`. Schedules are the exception:
+  `ngs_schedule_{season}`, with no final s. Highlight tracking is
   parquet only and lives on the release, not in this repository, because of its size.
 - Each release also has a `ngs_{dataset}_in_data_repo.csv` file with one row per published season.
 - Seasons are the starting year: 2025 is the 2025-26 season.
 - In the weekly passing, rushing and receiving tables, `week = 0` with `scope = "season"` is the season total.
 - `leaders` puts all seven leaderboards in one table (completion, expected rushing yards and yards after catch over
   expected, two for distance, speed, time to sack). Its `play_game_id` and `play_play_id` columns identify the play.
-- Tracking covers only plays Next Gen Stats tags as highlights, about 140 to 160 per regular-season week. In
-  `highlight_tracking` and `highlight_events`, `frame_id` counts a play's samples from 1 and joins the two tables.
+- Tracking covers only plays Next Gen Stats tags as highlights, about 150 in a typical regular-season
+  week since 2021 and fewer than 30 in 2018 and 2019. In
+  `highlight_tracking` and `highlight_events`, `frame_id` counts each play's samples from 1, so join the two
+  tables on `game_id`, `play_id` and `frame_id`.
 - Column names are the API's own, in snake_case, with nested fields joined by their parent's name
   (`player.gsisId` becomes `player_gsis_id`). Ids are text except `game_id`, `play_id` and `game_key`.
 
@@ -85,7 +88,7 @@ url <- paste0(
   "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/",
   "nfl_ngs_passing/ngs_passing_2025.csv"
 )
-passing <- read.csv(url)
+passing <- read.csv(url, colClasses = c(team_id = "character"))  # ids such as 0200 keep their zero
 ```
 
 ### **Rebuild it**
@@ -238,7 +241,7 @@ Every numbered stage in `python/`, one per dataset, in build order:
 uv sync --dev
 uv run pytest -q                 # offline
 uv run ruff check python tests
-bash -n scripts/*.sh
+(for f in scripts/*.sh; do bash -n "$f" || exit 1; done)
 ```
 
 - Publishing needs `GH_TOKEN` locally, or the `SDV_GH_TOKEN` secret in GitHub Actions.
