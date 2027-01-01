@@ -577,3 +577,5 @@ season,season_type,week,game_id,game_key,game_date,home_team_id,home_team_abbr,v
 2026,REG,16,2026122712,60406,12/27/2026,0200,ATL,4900,TB,visitor,1,MAY483453,4900,TB,Baker Mayfield,B.Mayfield,https://static.www.nfl.com/image/upload/{formatInstructions}/league/gjb8e69jtt1ffqf1afue,QB,6,212,30,23,0,1,
 2026,REG,16,2026122800,60417,12/28/2026,1540,DET,3410,NYG,home,1,GOF219636,1540,DET,Jared Goff,J.Goff,https://static.www.nfl.com/image/upload/{formatInstructions}/league/kaicbot8qhzrvddilbtp,QB,16,275,32,24,0,1,
 2026,REG,16,2026122800,60417,12/28/2026,1540,DET,3410,NYG,visitor,1,MCC189531,3410,NYG,J.J. McCarthy,J.McCarthy,https://static.www.nfl.com/image/upload/{formatInstructions}/league/eeecyzrxuih3pv2sywvx,QB,18,182,29,16,0,1,
+2026,REG,17,2026123100,60418,12/31/2026,0920,CIN,0325,BAL,home,1,BUR679731,0920,CIN,Joe Burrow,J.Burrow,https://static.www.nfl.com/image/upload/{formatInstructions}/league/gnnvcgui1cijybukk2w7,QB,9,410,59,36,0,4,
+2026,REG,17,2026123100,60418,12/31/2026,0920,CIN,0325,BAL,visitor,1,BRI516391,0325,BAL,Jacoby Brissett,J.Brissett,https://static.www.nfl.com/image/upload/{formatInstructions}/league/hcfyuh47s3um8k7gwq7z,QB,11,328,31,23,0,1,
